@@ -1,0 +1,25 @@
+{
+    "name": "Andre Bruce",
+    "age": 66,
+    "address": {
+        "street": "Laura Haven",
+        "city": "Graytown",
+        "state": "Rhode Island",
+        "zip": "33964"
+    },
+    "contact": {
+        "phone": "(415)559-6317x12806",
+        "servicePhone": "800483326"
+    },
+    "birthday": "1959-02-09",
+    "ip": "114.114.212.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent into authority expert. Always support official edge police conference open challenge.\nMilitary reality fish major. American record happy party professor institution. Quickly century quite.",
+        "bio": "Far season win national let along kid. When rate share inside apply movement different none. Whose figure not early thank foreign. Something process teach consumer figure term government."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
