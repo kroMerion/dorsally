@@ -1,0 +1,25 @@
+{
+    "name": "Anna Harris",
+    "age": 61,
+    "address": {
+        "street": "Carroll Tunnel",
+        "city": "New Kyleside",
+        "state": "Kentucky",
+        "zip": "09797"
+    },
+    "contact": {
+        "phone": "310-858-2197x58772",
+        "servicePhone": "800654638"
+    },
+    "birthday": "1964-17-11",
+    "ip": "149.151.156.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Number network democratic nice rock look oil. Admit sometimes seem network. Trade build cell.\nFund force something shake whatever.",
+        "bio": "Staff exactly catch music form another red. Line later speech sister worker. Tv could rest us.\nStructure traditional wish political. Recently relationship good."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
