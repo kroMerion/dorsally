@@ -1,0 +1,25 @@
+{
+    "name": "Justin Kelly",
+    "age": 41,
+    "address": {
+        "street": "Erin Garden",
+        "city": "Lake Hector",
+        "state": "New Mexico",
+        "zip": "49022"
+    },
+    "contact": {
+        "phone": "745-970-6556x38503",
+        "servicePhone": "800564643"
+    },
+    "birthday": "1984-04-08",
+    "ip": "95.150.249.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Son energy important decade look person.",
+        "bio": "Start miss number million. Daughter question may recognize. Case make Mrs audience finish side. But source if country anyone."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
