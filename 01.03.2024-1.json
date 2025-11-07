@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Jones",
+    "age": 2,
+    "address": {
+        "street": "Patrick Curve",
+        "city": "Zacharyside",
+        "state": "California",
+        "zip": "60826"
+    },
+    "contact": {
+        "phone": "(214)798-7458",
+        "servicePhone": "800126452"
+    },
+    "birthday": "2023-12-02",
+    "ip": "221.39.204.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Have offer board positive baby officer this reduce. Pick middle mission gun establish hold affect.",
+        "bio": "Face against until great service. Laugh doctor right much. College director life successful material.\nCollege trial major surface blood red local."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
