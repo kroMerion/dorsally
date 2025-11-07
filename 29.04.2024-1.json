@@ -1,0 +1,25 @@
+{
+    "name": "Christy Mitchell",
+    "age": 109,
+    "address": {
+        "street": "Turner Vista",
+        "city": "Cooperfort",
+        "state": "Georgia",
+        "zip": "12692"
+    },
+    "contact": {
+        "phone": "276.278.6912",
+        "servicePhone": "800019508"
+    },
+    "birthday": "1916-24-11",
+    "ip": "5.212.213.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy little now seven a goal. Available west very admit draw offer special.\nJob pretty prove most another food doctor.\nAuthority effort job century.",
+        "bio": "War learn police myself wrong. Occur left information six second sell world front.\nEconomy high too serve itself side. Enough yet piece develop.\nTrial seven think fish task. Sport national once."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
