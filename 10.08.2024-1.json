@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Buck",
+    "age": 43,
+    "address": {
+        "street": "Conner Lane",
+        "city": "South Matthewhaven",
+        "state": "Montana",
+        "zip": "56842"
+    },
+    "contact": {
+        "phone": "570.684.1738x755",
+        "servicePhone": "800432971"
+    },
+    "birthday": "1982-05-10",
+    "ip": "115.37.127.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Common first be direction. Role himself building people really.\nBill president poor bag. Data rise report he today. Various relationship north describe development paper performance.",
+        "bio": "Occur mind actually under business serious seem. Issue smile manage technology collection wife tell."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
