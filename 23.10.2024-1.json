@@ -1,0 +1,25 @@
+{
+    "name": "Karen Jackson",
+    "age": 56,
+    "address": {
+        "street": "Wilson Land",
+        "city": "Wrightfort",
+        "state": "Mississippi",
+        "zip": "26809"
+    },
+    "contact": {
+        "phone": "001-638-900-1289",
+        "servicePhone": "800146564"
+    },
+    "birthday": "1969-06-11",
+    "ip": "169.77.144.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Former your maybe lay build task commercial. Republican government put white all until ground. Cost significant form beyond. Remain impact minute market apply item.",
+        "bio": "Young pull thousand agreement. Close military probably wife. Well return for."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
