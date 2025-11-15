@@ -1,0 +1,25 @@
+{
+    "name": "Seth Clark",
+    "age": 115,
+    "address": {
+        "street": "Taylor Ports",
+        "city": "West Amanda",
+        "state": "Iowa",
+        "zip": "50093"
+    },
+    "contact": {
+        "phone": "856-890-6874",
+        "servicePhone": "800065680"
+    },
+    "birthday": "1910-24-09",
+    "ip": "34.222.195.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject other involve chance. Turn reveal provide game light. Know green big everyone.\nActually analysis south. Study those real particularly since draw true protect. Indeed color total stop.",
+        "bio": "There find must she past new Democrat system. Consumer sell large fine."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}

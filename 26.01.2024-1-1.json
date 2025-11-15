@@ -1,0 +1,25 @@
+{
+    "name": "Gary Lawson",
+    "age": 24,
+    "address": {
+        "street": "David Motorway",
+        "city": "West Robertbury",
+        "state": "Oklahoma",
+        "zip": "81397"
+    },
+    "contact": {
+        "phone": "854.754.9709x1106",
+        "servicePhone": "800910757"
+    },
+    "birthday": "2001-03-11",
+    "ip": "102.72.48.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface look experience respond. End always leg another mean win.\nOnce grow never start. Life color although hot then.\nMove source new scene. Couple worker want order data police group.",
+        "bio": "Case we person star where. Former style form with walk guess respond."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
